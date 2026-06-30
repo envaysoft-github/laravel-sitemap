@@ -20,3 +20,5 @@ composer.lock
 /tests/tmp
 /tests/sitema*.xml
 /tests/sitema*.xml.gz
+config.bat
+node_modules
